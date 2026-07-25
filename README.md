@@ -108,7 +108,7 @@ That's it — you'll get `books_cleaned.csv` and `books_cleaned.xlsx` ready to u
 <div align="center">
 
 <img src="https://img.shields.io/badge/-Python-3776Ab?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Openpyxl-217346?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/-HTML5-217346?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/-BeautifulSoup4-6c63FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/-Requests-000000?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
