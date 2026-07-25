@@ -46,11 +46,12 @@ It was built as part of the **CodeAlpha Web Scraping Internship Task**.
 
 ```
 📦 book-scraper
- ┣ 📜 book_scraper.py      # Scrapes all pages → books.csv
- ┣ 📜 books.csv              # Raw scraped data
- ┣ 📜 books_cleaned.csv      # Final cleaned CSV
- ┣ 📜 books_cleaned.xlsx     # Final cleaned Excel file
- ┗ 📜 README.md              # You are here 
+ ┣ 📜 book_scraper.py        # Scrapes all pages → books.csv
+ ┣ 📜 clean_books.py          # Cleans & arranges → books_cleaned.csv / .xlsx
+ ┣ 📜 books.csv                # Raw scraped data
+ ┣ 📜 books_cleaned.csv        # Final cleaned CSV
+ ┣ 📜 books_cleaned.xlsx       # Final cleaned Excel file
+ ┗ 📜 README.md                # You are here 👋
 ```
 
 ---
@@ -61,9 +62,10 @@ It was built as part of the **CodeAlpha Web Scraping Internship Task**.
 graph LR
     A[🌐 books.toscrape.com] -->|requests + BeautifulSoup| B[Raw HTML]
     B --> C[book_scraper.py]
-    C --> D[books.csv]
-    D --> E[books_cleaned.csv]
-    D --> F[books_cleaned.xlsx]
+    C --> D[📄 books.csv]
+    D --> E[clean_books.py]
+    E --> F[📊 books_cleaned.csv]
+    E --> G[📈 books_cleaned.xlsx]
 ```
 
 ---
