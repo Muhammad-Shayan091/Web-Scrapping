@@ -51,7 +51,7 @@ It was built as part of the **CodeAlpha Web Scraping Internship Task**.
  ┣ 📜 books.csv                # Raw scraped data
  ┣ 📜 books_cleaned.csv        # Final cleaned CSV
  ┣ 📜 books_cleaned.xlsx       # Final cleaned Excel file
- ┗ 📜 README.md                # You are here 👋
+ ┗ 📜 README.md                # You are here 
 ```
 
 ---
@@ -60,17 +60,17 @@ It was built as part of the **CodeAlpha Web Scraping Internship Task**.
 
 ```mermaid
 graph LR
-    A[🌐 books.toscrape.com] -->|requests + BeautifulSoup| B[Raw HTML]
+    A[books.toscrape.com] -->|requests + BeautifulSoup| B[Raw HTML]
     B --> C[book_scraper.py]
-    C --> D[📄 books.csv]
+    C --> D[books.csv]
     D --> E[clean_books.py]
-    E --> F[📊 books_cleaned.csv]
-    E --> G[📈 books_cleaned.xlsx]
+    E --> F[books_cleaned.csv]
+    E --> G[books_cleaned.xlsx]
 ```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1️⃣ Install dependencies
 ```bash
@@ -113,7 +113,7 @@ That's it — you'll get `books_cleaned.csv` and `books_cleaned.xlsx` ready to u
 
 ---
 
-## 📌 Notes
+## Notes
 
 > `books.toscrape.com` is a demo site built for scraping practice, so the data (titles, prices, ratings) is randomly generated and not real book information.
 
