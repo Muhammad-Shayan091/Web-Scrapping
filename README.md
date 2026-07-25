@@ -46,8 +46,8 @@ It was built as part of the **CodeAlpha Web Scraping Internship Task**.
 
 ```
 📦 book-scraper
- ┣ 📜 book_scraper.py        # Scrapes all pages → books.csv
- ┣ 📜 clean_books.py          # Cleans & arranges → books_cleaned.csv / .xlsx
+ ┣ 📜 book_scraper.py          # Scrapes all pages → books.csv
+ ┣ 📜 clean_books.py           # Cleans & arranges → books_cleaned.csv / .xlsx
  ┣ 📜 books.csv                # Raw scraped data
  ┣ 📜 books_cleaned.csv        # Final cleaned CSV
  ┣ 📜 books_cleaned.xlsx       # Final cleaned Excel file
